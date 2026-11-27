@@ -2,7 +2,7 @@
 
 ## Two questions, not one
 
-An SME loan decision mixes two questions:
+An corporate loan decision mixes two questions:
 
 1. **How risky is this company?** – answered from what we know about the customer (statements, questionnaire, bureau, behaviour).
 2. **How risky is this company *with this loan*?** – the same company is a different risk for a small revolving overdraft than for a large one-off construction loan.
