@@ -1,14 +1,14 @@
-# SME Credit Scoring Blueprint
+# Corporates Credit Scoring Blueprint
 
-**A practical blueprint for loan-level credit decisioning for small and medium enterprises (SMEs), where every customer is described by several data sources that differ in coverage, quality and refresh frequency.**
+**A practical blueprint for loan-level credit decisioning for small and medium enterprises (Corporates), where every customer is described by several data sources that differ in coverage, quality and refresh frequency.**
 
-This repository distils lessons from building an end-to-end SME loan scoring system at a commercial bank. **No bank data, model, number or internal system is included.** Every result below comes from a synthetic data generator (`sme_scoring/synthetic.py`) that mimics the *structure* of the problem, not its values.
+This repository distils lessons from building an end-to-end Corporates loan scoring system at a commercial bank. **No bank data, model, number or internal system is included.** Every result below comes from a synthetic data generator (`corporate_scoring/synthetic.py`) that mimics the *structure* of the problem, not its values.
 
 ---
 
-## Why SME scoring is different
+## Why Corporates scoring is different
 
-Retail scoring usually has one rich, homogeneous data source per applicant. SME lending does not:
+Retail scoring usually has one rich, homogeneous data source per applicant. corporate lending does not:
 
 | Data source | Typical coverage | Refreshed | Quirk |
 |---|---|---|---|
@@ -87,7 +87,7 @@ On this synthetic data logistic-regression stacking and leaf-LR stacking are wit
 ## Repository layout
 
 ```
-sme_scoring/
+corporate_scoring/
   synthetic.py   synthetic customers (5 snapshots) and loans – structure only, random values
   modelling.py   LeafLRModel (XGBoost + leaf LR + TTC, optional capped feature), ipw_weights, ScoreMap
   decision.py    Rule, decide(), scenario_grid(), scan_knockouts()
